@@ -4,7 +4,7 @@ We provide a **free** access using [iPad protocol](https://github.com/wechaty/we
 
 Any developers can add JuziBOT Inc's staff (Wechat number:botorange_yeah) as a Wechat friend. You will receive a review form after adding. If you pass the review and willing to write a blog, you can use our iPad protocol for free！
 
-> About JuziBOT Inc: Web protocol can not use in many accounts. As a result, JuziBOT Inc developed Wechaty iPad protocol based in Wechaty Web protocol.
+> **About JuziBOT Inc** : Web protocol can not use in many accounts. As a result, JuziBOT Inc developed Wechaty iPad protocol based in Wechaty Web protocol.
 
 ### Support the project
 
